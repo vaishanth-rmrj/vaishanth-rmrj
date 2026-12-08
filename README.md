@@ -1,5 +1,5 @@
 ## Greeting fellow humans! 
-I am Vaishanth Ramaraj, a Graduate student at University of Maryland pursuing Robotics Engineering. I'm a fan of cool algorithms, especially ones that 🔭 involve Computer Vision and Machine Learning.
+I'm a fan of cool algorithms, especially ones that 🔭 involve Computer Vision and Machine Learning.
 
 <img align="right" height="150" src="https://c.tenor.com/D5ScqejhhYkAAAAC/computer-typing.gif" style="border-radius:50%">
 
